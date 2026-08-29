@@ -49,6 +49,12 @@ python3 manage.py runserver
 6. Acesse a API navegável no navegador:
 http://127.0.0.1:8000/
 
+## Documentação da API (Swagger)
+
+O projeto conta com documentação interativa gerada automaticamente via `drf-spectacular`, onde é possível visualizar e testar todos os endpoints diretamente pelo navegador.
+
+Acesse em: http://127.0.0.1:8000/api/docs/
+
 
 ## Endpoints disponíveis
 
